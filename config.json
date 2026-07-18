@@ -1,0 +1,26 @@
+[
+  {
+    "category": "Piano",
+    "apps": [
+      { "url": "https://cestymour.github.io/chord-finder-midi/" },
+      { "url": "https://cestymour.github.io/chord-finder/" },
+      { "url": "https://cestymour.github.io/PianoPlay/" }
+    ]
+  },
+  {
+    "category": "Outils",
+    "apps": [
+      { "url": "https://cestymour.github.io/fp30-midi-soundboard/" },
+      { "url": "https://cestymour.github.io/comptage-tarot/" },
+      { "url": "https://cestymour.github.io/kanban/" }
+    ]
+  },
+  {
+    "category": "Jeux",
+    "apps": [
+      { "url": "https://cestymour.github.io/jeu-pendu/" },
+      { "url": "https://cestymour.github.io/sudoku/" },
+      { "url": "https://cestymour.github.io/learn-table/" }
+    ]
+  }
+]
