@@ -2,7 +2,7 @@
   {
     "category": "Piano",
     "apps": [
-      { "url": "https://cestymour.github.io/chord-finder-midi/" },
+      { "url": "https://cestymour.github.io/piano-chord-finder/" },
       { "url": "https://cestymour.github.io/chord-finder/" },
       { "url": "https://cestymour.github.io/PianoPlay/" }
     ]
